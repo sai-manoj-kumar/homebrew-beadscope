@@ -1,8 +1,8 @@
 class Beadscope < Formula
   desc "Local web UI for the beads (bd) issue tracker"
   homepage "https://github.com/sai-manoj-kumar/beadscope"
-  url "https://registry.npmjs.org/beadscope/-/beadscope-0.6.16.tgz"
-  sha256 "4d9e18a848a77501bc7bba11d0812cce10bb1f16c64169d53f0be74210b26f2b"
+  url "https://registry.npmjs.org/beadscope/-/beadscope-0.6.17.tgz"
+  sha256 "cde8cf8281c34b010c37ef4a518009f9ed51c805533f7269a8d03ee570c333f9"
   license "MIT"
 
   depends_on "beads"
